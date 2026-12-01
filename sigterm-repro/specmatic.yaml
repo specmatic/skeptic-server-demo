@@ -1,0 +1,26 @@
+version: 3
+components:
+  sources:
+    local:
+      filesystem:
+        directory: /usr/src/app
+  services:
+    mocks:
+      description: Local spec and Insights endpoints for the SIGTERM reproduction
+      definitions:
+        - definition:
+            source:
+              $ref: "#/components/sources/local"
+            specs:
+              - spec:
+                  id: specSource
+                  path: mocks/spec-source.yaml
+      runOptions:
+        openapi:
+          type: mock
+          host: 0.0.0.0
+          port: 9003
+dependencies:
+  services:
+    - service:
+        $ref: "#/components/services/mocks"

@@ -1,0 +1,15 @@
+openapi: 3.0.1
+info:
+  title: Repro spec source
+  version: 1.0.0
+paths:
+  /orders.yaml:
+    get:
+      operationId: getOrders
+      responses:
+        '200':
+          description: Valid OpenAPI spec
+          content:
+            application/yaml:
+              schema:
+                type: string

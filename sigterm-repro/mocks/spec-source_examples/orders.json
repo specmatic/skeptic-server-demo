@@ -1,0 +1,7 @@
+{
+  "http-request": { "method": "GET", "path": "/orders.yaml" },
+  "http-response": {
+    "status": 200,
+    "body": "openapi: 3.0.1\ninfo:\n  title: Orders API\n  version: 1.0.0\npaths:\n  /orders:\n    get:\n      responses:\n        '200':\n          description: List orders"
+  }
+}
